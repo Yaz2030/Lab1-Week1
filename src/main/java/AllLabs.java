@@ -329,9 +329,9 @@ Test data
                 int num = input.nextInt();
                 if (num == -1){
                     break;
-                } else if (num % 2 == 0){
+                } else if (num > 0){
                     positivenumbers++;
-                }else if (num % 2 == 1) {
+                }else if (num < 0) {
                     negativenumbers++;
                 }else {
                     zeronumbers++;
@@ -339,7 +339,7 @@ Test data
             }
         System.out.println(positivenumbers + " positives");
             System.out.println(negativenumbers + " negatives");
-            System.out.println(zeronumbers + " zeronumbers");
+            System.out.println(zeronumbers + " zero");
 
 
 
